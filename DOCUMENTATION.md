@@ -6,7 +6,6 @@ You can see below the API reference of this module.
 Parse database URIs
 
 #### Params
-
 - **String** `uri`: The database uri.
 
 #### Return
